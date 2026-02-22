@@ -1,0 +1,17 @@
+name: airtable
+version: 1.0.0
+description: Read and write records in Airtable bases
+author: Harness
+config:
+  - key: AIRTABLE_TOKEN
+    description: "Airtable Personal Access Token (from airtable.com/create/tokens)"
+    required: true
+    secret: true
+  - key: AIRTABLE_BASE_ID
+    description: "Airtable Base ID (starts with app..., found in base URL)"
+    required: true
+    secret: false
+  - key: AIRTABLE_TABLE_NAME
+    description: "Default table name to use (e.g. Table 1, Contacts, Leads)"
+    required: false
+    secret: false
